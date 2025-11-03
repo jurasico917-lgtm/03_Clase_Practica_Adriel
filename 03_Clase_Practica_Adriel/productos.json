@@ -1,0 +1,23 @@
+{
+    "1": {
+        "id": "1",
+        "nombre": "Teclado Mecánico RGB",
+        "descripcion": "Teclado mecánico con retroiluminación RGB y switches azules.",
+        "precio": 89.99,
+        "imagen": "img\/png70-t4-width720.webp"
+    },
+    "2": {
+        "id": "2",
+        "nombre": "Mouse Gamer Óptico",
+        "descripcion": "Sensor de alta precisión y luces personalizables.",
+        "precio": 59.99,
+        "imagen": "img\/png70-t4-width720 (1).webp"
+    },
+    "3": {
+        "id": "3",
+        "nombre": "Auriculares Inalámbricos",
+        "descripcion": "Sonido envolvente y batería de larga duración.",
+        "precio": 120,
+        "imagen": "img\/png70-t4-width720 (2).webp"
+    }
+}
